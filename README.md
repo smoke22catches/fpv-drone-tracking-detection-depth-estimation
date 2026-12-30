@@ -6,7 +6,7 @@ To achive this result the computer vision model would be trained and optimized f
 
 The whole project should be automated using MLOps practices.
 
-Todo:
+## Todo
 
 Training pipeline (MLOps)
 
