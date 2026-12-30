@@ -1,0 +1,22 @@
+[project]
+name = "fpv-drone-tracking-detection-depth-estimation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Mykhailo Marchuk", email = "smoke22catches@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "gdown>=7.0.1",
+    "opencv-contrib-python>=5.1.0.95",
+    "tqdm>=4.70.2",
+    "ultralytics>=8.4.267",
+]
+
+[project.scripts]
+fpv-drone-tracking-detection-depth-estimation = "fpv_drone_tracking_detection_depth_estimation:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
